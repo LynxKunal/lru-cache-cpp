@@ -1,6 +1,5 @@
 # LRU Cache (C++17)
 
-[![CI](https://github.com/OWNER/lru-cache-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/lru-cache-cpp/actions/workflows/ci.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
